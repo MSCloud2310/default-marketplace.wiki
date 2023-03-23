@@ -6,7 +6,7 @@
 
 ## Providers class diagram
 
-![Providers class diagram](https://user-images.githubusercontent.com/48973101/227110722-578fc5ff-c25d-40fc-9cf9-7108ccc2051c.png)
+![Providers class diagram](https://user-images.githubusercontent.com/48973101/227125361-171583fc-aa6c-49bc-8151-9b3d486ac92f.png)
 
 # REST API components
 
