@@ -6,7 +6,7 @@
 
 ## Users class diagram
 
-![Users class diagram](https://user-images.githubusercontent.com/48973101/226957796-366ddea4-1467-4513-9ff2-90e6de99cff7.png)
+![Users class diagram](https://user-images.githubusercontent.com/48973101/227071875-bbed8d5c-2826-4fb3-850e-134c626593f3.png)
 
 # REST API components
 
