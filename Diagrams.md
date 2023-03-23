@@ -4,7 +4,7 @@
 
 # Class diagrams
 
-## Users class diagram
+## Providers class diagram
 
 ![Providers class diagram](https://user-images.githubusercontent.com/48973101/227098505-ba02f68d-adaf-4c3d-a7e1-51ea7aed9be9.png)
 
