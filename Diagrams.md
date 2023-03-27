@@ -14,6 +14,8 @@
 
 ## MS Orders class diagram
 
+![MS orders class diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/cac503bd6c900ce30337418981d61fd802d6ea7f/docs/wiki/img/class_diagram_orders.svg)
+
 # Persistence diagrams
 
 ## MS Users entity relationship diagram
@@ -27,6 +29,14 @@
 ## MS Orders JSON schema diagram
 
 ![MS orders persistence diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/9a7c33022887ce9ac704b9901ae9ce948b55597b/docs/wiki/img/persistence_diagram_orders.svg)
+
+# Components diagram
+
+![Components diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/cac503bd6c900ce30337418981d61fd802d6ea7f/docs/wiki/img/components_diagram.svg)
+
+# Deployment diagram
+
+![Deployment diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/cac503bd6c900ce30337418981d61fd802d6ea7f/docs/wiki/img/deployment_diagram.svg)
 
 # REST API components
 
