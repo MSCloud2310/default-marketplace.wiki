@@ -1,8 +1,18 @@
 # Use case diagram
 
-![System use case diagram](https://user-images.githubusercontent.com/48973101/226077401-dc62c178-bda3-43c4-a19a-06992535d0f4.png)
+![System use case diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/4914b3cbf5c9a7298f926919725927a69d85780b/docs/wiki/img/use_case_diagram.svg)
 
 # Class diagrams
+
+## MS Users class diagram
+
+![MS users class diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/4914b3cbf5c9a7298f926919725927a69d85780b/docs/wiki/img/class_diagram_users.svg)
+
+## MS Services class diagram
+
+![MS services class diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/4914b3cbf5c9a7298f926919725927a69d85780b/docs/wiki/img/class_diagram_services.svg)
+
+## MS Orders class diagram
 
 # Persistence diagrams
 
