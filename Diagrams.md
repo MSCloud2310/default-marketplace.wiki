@@ -24,7 +24,7 @@
 
 ## MS Services entity relationship diagram
 
-![MS services persistence diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/9a7c33022887ce9ac704b9901ae9ce948b55597b/docs/wiki/img/persistence_diagram_services.svg)
+![MS services persistence diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/bef8ada4fa73f76831e661de7db0c67743a78f01/docs/wiki/img/persistence_diagram_services.svg)
 
 ## MS Orders JSON schema diagram
 
