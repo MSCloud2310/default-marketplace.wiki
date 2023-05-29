@@ -10,7 +10,7 @@
 
 ## MS Services class diagram
 
-![MS services class diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/4914b3cbf5c9a7298f926919725927a69d85780b/docs/wiki/img/class_diagram_services.svg)
+![MS services class diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/ed4c028ac03c2d3f241101c7ab97e2abe885d51e/docs/wiki/img/class_diagram_services.svg)
 
 ## MS Orders class diagram
 
