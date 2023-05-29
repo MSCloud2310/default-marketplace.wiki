@@ -36,7 +36,7 @@
 
 # Deployment diagram
 
-![Deployment diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/6f7ccbce4b61ec2937ebaab3b536b745e89ace41/docs/wiki/img/deployment_diagram.svg)
+![Deployment diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/08c4f6d17ac6323fd5e2b4d2d68eadbe7a9fef1a/docs/wiki/img/deployment_diagram.svg)
 
 # REST API components
 
