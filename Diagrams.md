@@ -28,7 +28,7 @@
 
 ## MS Orders JSON schema diagram
 
-![MS orders persistence diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/9a7c33022887ce9ac704b9901ae9ce948b55597b/docs/wiki/img/persistence_diagram_orders.svg)
+![MS orders persistence diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/edf1cbc0acbda0de6d3a4e42bfb9b3a996e02ca0/docs/wiki/img/persistence_diagram_orders.svg)
 
 # Components diagram
 
