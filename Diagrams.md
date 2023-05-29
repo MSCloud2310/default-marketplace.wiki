@@ -14,7 +14,7 @@
 
 ## MS Orders class diagram
 
-![MS orders class diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/cac503bd6c900ce30337418981d61fd802d6ea7f/docs/wiki/img/class_diagram_orders.svg)
+![MS orders class diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/29768f58eb662603d670effea8220b53913b3071/docs/wiki/img/class_diagram_orders.svg)
 
 # Persistence diagrams
 
