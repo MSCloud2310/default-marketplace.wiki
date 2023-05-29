@@ -32,7 +32,7 @@
 
 # Components diagram
 
-![Components diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/98db0af8c78761c43235a52e5a4163dfaf26ae63/docs/wiki/img/components_diagram.svg)
+![Components diagram](https://raw.githubusercontent.com/MSCloud2310/default-marketplace/73c3607bc1c0f44d01be903f66edb6bd6d31b057/docs/wiki/img/components_diagram.svg)
 
 # Deployment diagram
 
